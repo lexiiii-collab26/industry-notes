@@ -1,4 +1,4 @@
-# AI Creator Ecosystem: What Should Be In-House vs. Outsourced?
+# What should an AI company actually own in a creator ecosystem?
 
 As AI companies increasingly invest in creator and builder ecosystems, one question keeps coming up:
 
